@@ -40,3 +40,7 @@ Storing my Initial learning code for DS and algo and solutions from various webs
 - [**Interview Basics**](https://github.com/Pratham82/DSA/tree/master/Problem_Solving/Interview-Basics) - Interview preparation problems
 - [**Advent of Code**](https://github.com/Pratham82/DSA/tree/master/Problem_Solving/Advent_of_code) - Advent of Code solutions
 - [**Edabit**](https://github.com/Pratham82/DSA/tree/master/Problem_Solving/edabit) - Edabit coding challenges
+
+## 🔗 External Resources
+
+- [**Egor Howell - Notion**](https://egorhowell.notion.site/30f2dbb15bea80b3a706c3591fba08e4?v=30f2dbb15bea8045bd4e000c99fcac17) - Saved Notion resource
